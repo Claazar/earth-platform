@@ -366,7 +366,7 @@ public final class ServerCubeWorld extends CubeWorld {
             }
             try {
                 workers.execute(() -> {
-                    TickShare.giveWay();
+                    //TickShare.giveWay();
                     if (always || wanted(x, y, z)) { ready.add(generateCube(key, x, y, z)); generated.increment(); }
                     else { droppedKeys.add(key); dropped.increment(); }
                 });
